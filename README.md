@@ -46,12 +46,6 @@ I'm a 5th-semester **Applied Computer Science** student at **Lodz University of 
 
 ---
 
-### 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=wozniakmichal1&show_icons=true&theme=tokyonight)
-
----
-
 ### 📫 Connect With Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/michał-woźniak-889745302/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:m.t.wozniak04@gmail.com)
